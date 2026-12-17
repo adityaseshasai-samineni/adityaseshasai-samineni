@@ -5,8 +5,9 @@ I work where models meet hardware: how DNN and LLM workloads stress accelerators
 (EEG signals, deepfake detection) and Linux driver work.
 
 - 🔬 **Now:** studying DRAM address mapping and row-buffer policies for transformer/MoE attention traffic (gem5 + llama.cpp traces → Ramulator/DRAMSim)
-- 💼 **Previously:** Intern at SanDisk (Western Digital), automating flash/SSD test scenarios with Python, Django and Linux
-- 🎓 MS by Research, CSE: IIIT Hyderabad · B.Tech CSE (AI & ML): SRM University AP
+- 💼 **Previously:** Design Verification Engineer 1 at **Sandisk** (Jul 2025 – Jul 2026), after a System Design Verification internship there (Sep 2024 – Jun 2025): cross-platform Python test automation for flash/SSD storage on Windows, macOS and Linux
+- 🧠 **Research intern**, SRM University AP (2023): EEG-based person authentication
+- 🎓 MS by Research, CSE: IIIT Hyderabad · B.Tech CSE (AI & ML) with a minor in Psychology: SRM University AP
 - 📫 [LinkedIn](https://www.linkedin.com/in/adityaseshasai-samineni) · [Portfolio](https://adityaseshasai-samineni.github.io/portfolio/) · sassai2003@gmail.com
 
 ---
@@ -27,7 +28,7 @@ I work where models meet hardware: how DNN and LLM workloads stress accelerators
 **Languages:** Python · C/C++ · Java · Kotlin · JavaScript · SQL  
 **ML:** TensorFlow / Keras · scikit-learn · MNE (EEG) · Pandas / NumPy  
 **Systems:** gem5 · SCALE-Sim · Ramulator / DRAMSim · Linux · Git  
-**Web:** Django · Node.js / Express · React · Streamlit
+**Web:** Django · MERN (MongoDB, Express, React, Node.js) · Streamlit
 
 ### 📜 Certifications
 
