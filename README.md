@@ -1,8 +1,8 @@
 # Hi, I'm Aditya 👋
 
 **MS by Research (CSE) student at [IIIT Hyderabad](https://www.iiit.ac.in/)**, working on **ML systems & computer architecture**.
-I work where models meet hardware: how DNN and LLM workloads stress accelerators and memory, plus applied ML
-(EEG signals, deepfake detection) and Linux driver work.
+I work where models meet hardware: how DNN and LLM workloads stress accelerators, memory and storage. Before IIIT I spent nearly
+two years in storage verification at Sandisk, and in undergrad I published on EEG biometrics.
 
 - 🔬 **Now:** studying DRAM address mapping and row-buffer policies for transformer/MoE attention traffic (gem5 + llama.cpp traces → Ramulator/DRAMSim)
 - 💼 **Previously:** Design Verification Engineer 1 at **Sandisk** (Jul 2025 – Jul 2026), after a System Design Verification internship there (Sep 2024 – Jun 2025): cross-platform Python test automation for flash/SSD storage on Windows, macOS and Linux
@@ -20,8 +20,17 @@ I work where models meet hardware: how DNN and LLM workloads stress accelerators
 | [**amcas-project**](https://github.com/adityaseshasai-samineni/amcas-project) | Trace-driven study of DRAM row-buffer behaviour for LLM/MoE inference; patched gem5 to attribute physical accesses to tensors | gem5, llama.cpp, C, Python |
 | [**libfprint Goodix 27c6:55a4**](https://github.com/TheWeirdDev/libfprint-goodix55b4-milan) | Upstream PR adding experimental support for a laptop fingerprint sensor, a read-only probe tool and a PSK-recovery fix | C, libfprint |
 | [**deepfake_model**](https://github.com/adityaseshasai-samineni/deepfake_model) | Capstone: lightweight deepfake detector fusing spatial + frequency features (EfficientNet-Lite0, FNet, MobileViT), shipped to an [Android app](https://github.com/adityaseshasai-samineni/DeepfakeDetection) | TensorFlow, Kotlin |
-| [**EEG_based_personal_authentication**](https://github.com/adityaseshasai-samineni/EEG_based_personal_authentication) | Person authentication from brain signals; research extended to 95% accuracy ([report](https://github.com/adityaseshasai-samineni/ML_Project/blob/main/report_mlpro.pdf)) | Python, scikit-learn, MNE |
+| [**EEG_based_personal_authentication**](https://github.com/adityaseshasai-samineni/EEG_based_personal_authentication) | Person authentication from brain signals; grew into an IEEE OCIT 2024 paper and a CRC Press chapter (see below) | Python, scikit-learn, MNE |
 | [**dataset-preprocessor-streamlit**](https://github.com/adityaseshasai-samineni/dataset-preprocessor-streamlit) | No-code dataset cleaning & preprocessing app — [live demo](https://preprocess-data.streamlit.app) | Streamlit, Pandas |
+
+### 📄 Publications
+
+- **A Framework for Robust Person Identification Using Brain Signals.** A. S. S. Samineni et al.
+  *2024 OITS International Conference on Information Technology (OCIT)*, IEEE.
+  [doi:10.1109/OCIT65031.2024.00057](https://doi.org/10.1109/OCIT65031.2024.00057): EEG authentication on 109 subjects; a CNN reaches 92% accuracy.
+- **Task-Based EEG Biometric Recognition with Varying Electrodes for Secure and Responsible AI in IoT and IoMT Systems.** A. S. S. Samineni et al.
+  Chapter in *Secure and Responsible AI in 6G Technology-Enabled IoT Systems*, CRC Press, 2026.
+  [doi:10.1201/9781003784555-20](https://doi.org/10.1201/9781003784555-20)
 
 ### 🛠️ Toolbox
 
