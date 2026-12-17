@@ -5,7 +5,7 @@ I work where models meet hardware: how DNN and LLM workloads stress accelerators
 two years in storage verification at Sandisk, and in undergrad I published on EEG biometrics.
 
 - 🔬 **Course project, Monsoon 2026:** AMCAS, for Advanced Memory Circuits and Systems at IIIT Hyderabad (with Prasanna N R): DRAM address mapping and row-buffer policies for transformer/MoE inference traffic (gem5 + llama.cpp traces → Ramulator/DRAMsim3)
-- 💼 **Previously:** Design Verification Engineer 1 (contract) at **Sandisk** (Jul 2025 – Jul 2026), after a System Design Verification internship there (Sep 2024 – Jun 2025). Built a Django dashboard for 800+ lab test machines, automated NVMe SSD power and performance testing, and fine-tuned Qwen3-4B on the NVMe spec for an internal assistant prototype
+- 💼 **Previously:** Design Verification Engineer 1 (contract) at **Sandisk** (Jul 2025 – Jul 2026), after a System Design Verification internship there (Sep 2024 – Jun 2025). Built internal web tools and test automation for flash and SSD validation
 - 🧠 **Research intern**, SRM University AP (2023): EEG-based person authentication
 - 🎓 MS by Research, CSE: IIIT Hyderabad · B.Tech CSE (AI & ML) with a minor in Psychology: SRM University AP
 - 📫 [LinkedIn](https://www.linkedin.com/in/adityaseshasai-samineni) · [Portfolio](https://adityaseshasai-samineni.github.io/portfolio/) · sassai2003@gmail.com
