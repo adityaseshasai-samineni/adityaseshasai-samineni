@@ -1,11 +1,12 @@
 # Hi, I'm Aditya 👋
 
-**ML systems & computer architecture.** I work where models meet hardware: how DNN and LLM workloads stress
-accelerators and memory, plus applied ML (EEG signals, deepfake detection) and Linux driver work.
+**MS by Research (CSE) student at [IIIT Hyderabad](https://www.iiit.ac.in/)**, working on **ML systems & computer architecture**.
+I work where models meet hardware: how DNN and LLM workloads stress accelerators and memory, plus applied ML
+(EEG signals, deepfake detection) and Linux driver work.
 
 - 🔬 **Now:** studying DRAM address mapping and row-buffer policies for transformer/MoE attention traffic (gem5 + llama.cpp traces → Ramulator/DRAMSim)
 - 💼 **Previously:** Intern at SanDisk (Western Digital), automating flash/SSD test scenarios with Python, Django and Linux
-- 🎓 B.Tech CSE (AI & ML), SRM University AP
+- 🎓 MS by Research, CSE: IIIT Hyderabad · B.Tech CSE (AI & ML): SRM University AP
 - 📫 [LinkedIn](https://www.linkedin.com/in/adityaseshasai-samineni) · [Portfolio](https://adityaseshasai-samineni.github.io/portfolio/) · sassai2003@gmail.com
 
 ---
